@@ -1,5 +1,5 @@
 nguon,quyet_dinh,can_cu,loc_bo,ghi_chu
-S1A_APP,…,…,,
-S1B_APP,…,…,,
-S2_MOI_GIOI,…,…,,
-S3_DOI_TAC,…,…,,
+S1A_APP,LOAI,"Không có sự đồng ý riêng cho mục đích huấn luyện AI; điều khoản 2023–2024 chỉ ghi chung ""cải thiện dịch vụ"", không đáp ứng yêu cầu đồng ý rõ ràng theo từng mục đích (Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15, Điều 9).",,Chỉ cân nhắc dùng lại nếu thu thập được sự đồng ý bổ sung hợp lệ cho mục đích huấn luyện.
+S1B_APP,DUNG_CO_DIEU_KIEN,"Có ô đồng ý riêng không bật sẵn cho mục đích dùng hồ sơ đã ẩn tên để cải thiện quy trình tuyển dụng và huấn luyện mô hình (Luật 91/2025 Điều 9); nhãn do nhân viên tuyển dụng CaseCo gán (tương quan điểm test +0,40).",phan_doi_huan_luyen=co,"Phải lọc bỏ 23 hồ sơ đã phản đối huấn luyện (quyền phản đối Ngày 6); cần đánh giá thêm thành phần nhóm, thiên lệch nhãn và biến đại diện trước khi duyệt huấn luyện."
+S2_MOI_GIOI,LOAI,"Mua từ công ty môi giới (120 triệu đồng) nhưng không có bằng chứng sự đồng ý và không rõ mục đích thu thập ban đầu (thiếu cơ sở pháp lý theo Luật 91/2025); nhãn do bên môi giới tự gán hầu như không tương quan với điểm test (-0,11).",,Báo Pháp chế và DPO rà soát tính hợp pháp của việc mua dữ liệu và lập biên bản tiêu hủy tập dữ liệu này.
+S3_DOI_TAC,LOAI,"Dữ liệu chuyển giao khi sáp nhập hãng taxi năm 2023 chỉ phục vụ ""vận hành đội xe"" theo hợp đồng, không có sự đồng ý huấn luyện AI; nhãn phản ánh tiêu chí tuyển dụng của hãng cũ khác CaseCo.",,Giữ riêng cho mục đích vận hành theo hợp đồng sáp nhập; không đưa vào tập huấn luyện DriverFast.
