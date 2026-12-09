@@ -10,7 +10,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | @vinhnk2753-blip | | | Thực hiện toàn bộ Chu trình 1–3 (`vong-doi.csv`, `su-co.csv`, `yeu-cau-kiem-duoc.csv`), Lab A (`quyet-dinh-nguon.csv`, `quyet-dinh-thuoc-tinh.csv`, `datasheet.md`), Lab B (`khao-sat-phan-loai.csv`, `danh-muc-ai.csv`, `risk-register.csv`), ghi chép `lab-7.md` và mục Quản trị AI trong `charter-v0.md` |
+| 1 | @vinhnk2753-blip | Nguyễn Khánh Vinh | 2A202603390 | Thực hiện toàn bộ Chu trình 1–3 (`vong-doi.csv`, `su-co.csv`, `yeu-cau-kiem-duoc.csv`), Lab A (`quyet-dinh-nguon.csv`, `quyet-dinh-thuoc-tinh.csv`, `datasheet.md`), Lab B (`khao-sat-phan-loai.csv`, `danh-muc-ai.csv`, `risk-register.csv`), ghi chép `lab-7.md` và mục Quản trị AI trong `charter-v0.md` |
 
 ## Vai trong ba chu trình và Lab 7
 
